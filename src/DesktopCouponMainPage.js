@@ -1,4 +1,4 @@
-import { useState, useCallback } from 'react';
+import { useState } from 'react';
 import styles from './DesktopCouponMainPage.module.css';
 import translations from './translations';
 import ContactFormModal from './ContactFormModal';
@@ -22,7 +22,6 @@ import iconTwitter from './assets/images/footer/icon_x.svg';
 import footerLogo from './assets/images/logo-header.svg';
 import testimonialImage from './assets/images/testimonial.svg';
 import mockupSection2 from './assets/images/mockup-section2.svg';
-import mockupEvent from './assets/images/mockup-event.svg';
 import object1 from './assets/images/object-1.svg';
 import object2 from './assets/images/object-2.svg';
 import object3 from './assets/images/object-3.svg';
@@ -34,10 +33,6 @@ const DesktopCouponMainPage = () => {
       const [language, setLanguage] = useState('th');
       const [isModalOpen, setIsModalOpen] = useState(false);
       const t = translations[language];
-
-      const onPricingPlanTextClick = useCallback(() => {
-            console.log('Pricing plan clicked');
-      }, []);
 
       const toggleLanguage = () => {
             setLanguage(prevLang => prevLang === 'th' ? 'en' : 'th');
