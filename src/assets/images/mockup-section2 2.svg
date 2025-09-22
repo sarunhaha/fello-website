@@ -1,0 +1,79 @@
+<svg width="498" height="385" viewBox="0 0 498 385" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dashboard 1 -->
+  <g transform="translate(267, 0)">
+    <rect width="230" height="209" rx="12" fill="white" filter="url(#shadow1)"/>
+    <rect x="10" y="10" width="210" height="30" rx="4" fill="#8ac441"/>
+    <rect x="10" y="50" width="100" height="60" rx="4" fill="#E8F5E1"/>
+    <rect x="120" y="50" width="100" height="60" rx="4" fill="#F0F8E8"/>
+    <rect x="10" y="120" width="210" height="70" rx="4" fill="#FAFFF3"/>
+    <!-- Chart bars -->
+    <rect x="30" y="140" width="20" height="40" rx="2" fill="#8ac441" opacity="0.6"/>
+    <rect x="60" y="130" width="20" height="50" rx="2" fill="#8ac441" opacity="0.7"/>
+    <rect x="90" y="135" width="20" height="45" rx="2" fill="#8ac441" opacity="0.8"/>
+    <rect x="120" y="125" width="20" height="55" rx="2" fill="#8ac441" opacity="0.9"/>
+    <rect x="150" y="145" width="20" height="35" rx="2" fill="#8ac441"/>
+    <rect x="180" y="140" width="20" height="40" rx="2" fill="#8ac441" opacity="0.7"/>
+  </g>
+
+  <!-- Dashboard 2 -->
+  <g transform="translate(0, 65)">
+    <rect width="257" height="209" rx="12" fill="white" filter="url(#shadow2)"/>
+    <rect x="10" y="10" width="237" height="35" rx="4" fill="#8ac441"/>
+    <text x="20" y="32" fill="white" font-family="Arial" font-size="14" font-weight="bold">Member Management</text>
+    <!-- Member list -->
+    <rect x="10" y="55" width="237" height="40" rx="4" fill="#F8F9FA"/>
+    <circle cx="30" cy="75" r="10" fill="#8ac441" opacity="0.3"/>
+    <rect x="50" y="68" width="80" height="6" rx="2" fill="#8ac441"/>
+    <rect x="50" y="78" width="60" height="4" rx="1" fill="#B0B0B0"/>
+    
+    <rect x="10" y="105" width="237" height="40" rx="4" fill="#F8F9FA"/>
+    <circle cx="30" cy="125" r="10" fill="#8ac441" opacity="0.3"/>
+    <rect x="50" y="118" width="80" height="6" rx="2" fill="#8ac441"/>
+    <rect x="50" y="128" width="60" height="4" rx="1" fill="#B0B0B0"/>
+    
+    <rect x="10" y="155" width="237" height="40" rx="4" fill="#F8F9FA"/>
+    <circle cx="30" cy="175" r="10" fill="#8ac441" opacity="0.3"/>
+    <rect x="50" y="168" width="80" height="6" rx="2" fill="#8ac441"/>
+    <rect x="50" y="178" width="60" height="4" rx="1" fill="#B0B0B0"/>
+  </g>
+
+  <!-- Event Card -->
+  <g transform="translate(173, 176)">
+    <rect width="201" height="209" rx="12" fill="white" filter="url(#shadow3)"/>
+    <rect x="10" y="10" width="181" height="30" rx="4" fill="#8ac441"/>
+    <text x="20" y="30" fill="white" font-family="Arial" font-size="14" font-weight="bold">Events</text>
+    <!-- Calendar icon -->
+    <rect x="10" y="50" width="181" height="100" rx="8" fill="#F0F8E8"/>
+    <rect x="30" y="70" width="141" height="60" rx="4" fill="white"/>
+    <!-- Calendar grid -->
+    <rect x="40" y="80" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    <rect x="60" y="80" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    <rect x="80" y="80" width="15" height="15" rx="2" fill="#8ac441"/>
+    <rect x="100" y="80" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    <rect x="120" y="80" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    
+    <rect x="40" y="100" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    <rect x="60" y="100" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    <rect x="80" y="100" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    <rect x="100" y="100" width="15" height="15" rx="2" fill="#8ac441"/>
+    <rect x="120" y="100" width="15" height="15" rx="2" fill="#E8F5E1"/>
+    
+    <!-- Event details -->
+    <rect x="10" y="160" width="181" height="35" rx="4" fill="#FAFFF3"/>
+    <rect x="20" y="170" width="60" height="6" rx="2" fill="#8ac441"/>
+    <rect x="20" y="179" width="100" height="4" rx="1" fill="#B0B0B0"/>
+  </g>
+
+  <!-- Shadows -->
+  <defs>
+    <filter id="shadow1" x="-4" y="-2" width="238" height="217">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+    <filter id="shadow2" x="-4" y="-2" width="265" height="217">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+    <filter id="shadow3" x="-4" y="-2" width="209" height="217">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+</svg>

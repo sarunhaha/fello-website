@@ -1,0 +1,563 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.desktopCouponMainPage {
+  width: 100%;
+  background-color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Header Section */
+.logoHeaderParent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logoHeaderIcon {
+  height: 40px;
+  width: auto;
+}
+
+.pricingPlanParent {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.pricingPlan,
+.div {
+  font-size: 16px;
+  color: #374151;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.pricingPlan:hover,
+.div:hover {
+  color: #4F46E5;
+}
+
+.button,
+.button3 {
+  background: #4F46E5;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.button:hover,
+.button3:hover {
+  background: #4338CA;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.content01 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 80px 60px;
+  background: linear-gradient(135deg, #F3F4F6 0%, #FFFFFF 100%);
+}
+
+.contentLeft {
+  flex: 1;
+  max-width: 600px;
+}
+
+.gettingStartedWithContainer {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+.p {
+  margin: 0;
+}
+
+.withLotsOf {
+  font-size: 18px;
+  color: #6B7280;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.mockupHeroIcon {
+  flex: 1;
+  max-width: 600px;
+  height: auto;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.1));
+}
+
+/* Partners Section */
+.objectParent {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px 80px;
+  background: #F9FAFB;
+  gap: 40px;
+}
+
+.objectIcon,
+.objectIcon2,
+.objectIcon3,
+.objectIcon4,
+.objectIcon5,
+.objectIcon6 {
+  height: 60px;
+  width: auto;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.objectIcon:hover,
+.objectIcon2:hover,
+.objectIcon3:hover,
+.objectIcon4:hover,
+.objectIcon5:hover,
+.objectIcon6:hover {
+  opacity: 1;
+}
+
+/* Content Section 02 */
+.content02 {
+  padding: 80px 80px;
+  background: white;
+}
+
+.manageYourProjectsParent {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 60px;
+}
+
+.manageYourProjects,
+.manageYourProjects2,
+.manageYourProjects3 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+.withLotsOfContainer {
+  font-size: 18px;
+  color: #6B7280;
+  line-height: 1.8;
+}
+
+.frameParent {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-top: 60px;
+}
+
+.frameGroup {
+  flex: 1;
+}
+
+.frameContainer,
+.frameDiv {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.wrapper {
+  width: 48px;
+  height: 48px;
+  background: #EEF2FF;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.b {
+  font-size: 20px;
+  color: #4F46E5;
+}
+
+.createAProjectParent {
+  flex: 1;
+}
+
+.createAProject {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.withLotsOf2,
+.withLotsOf3 {
+  font-size: 16px;
+  color: #6B7280;
+  line-height: 1.6;
+}
+
+.mockupSection2 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.icon,
+.icon2,
+.eventIcon {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Facts Section */
+.facts {
+  background: #4F46E5;
+  padding: 60px 80px;
+}
+
+.copy6Parent {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+}
+
+.copy6,
+.parent {
+  color: white;
+}
+
+.b4 {
+  font-size: 48px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.satisfactionRateFrContainer,
+.averageCustomerRatContainer {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Features Section */
+.desktopCouponMainPageInner {
+  padding: 80px 80px;
+  background: #F9FAFB;
+}
+
+.manageYourProjectsGroup {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.frameParent3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.memberManagementParent {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.memberManagementParent:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.memberManagementIcon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+.marketing {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.jobs,
+.jobs4 {
+  font-size: 14px;
+  color: #6B7280;
+  line-height: 1.6;
+}
+
+/* Testimonials Section */
+.manageYourProjectsContainer {
+  padding: 80px 80px;
+  background: white;
+  text-align: center;
+}
+
+.frameParent5 {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.frameWrapper {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 350px;
+}
+
+.menThaiOnlyOne {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.myNewSite {
+  font-size: 16px;
+  color: #374151;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.ianKlein {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Footer Section */
+.footer09 {
+  background: #111827;
+  padding: 40px 80px 20px;
+  color: white;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.groupParent {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.frameChild {
+  height: 40px;
+}
+
+.simpleToolsStronger {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.iconLineParent {
+  display: flex;
+  gap: 20px;
+}
+
+.iconLine,
+.iconYoutube {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.iconLine:hover,
+.iconYoutube:hover {
+  opacity: 1;
+}
+
+.bottom {
+  padding-top: 20px;
+  text-align: center;
+}
+
+.greelogix202x {
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .frameParent3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .logoHeaderParent,
+  .content01,
+  .content02,
+  .facts,
+  .desktopCouponMainPageInner,
+  .manageYourProjectsContainer,
+  .footer09 {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .content01 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gettingStartedWithContainer {
+    font-size: 32px;
+  }
+
+  .frameParent {
+    flex-direction: column;
+  }
+
+  .frameParent3 {
+    grid-template-columns: 1fr;
+  }
+
+  .frameParent5 {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .copy6Parent {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .pricingPlanParent {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .objectParent {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.contentLeft,
+.mockupHeroIcon,
+.frameContainer,
+.frameDiv,
+.memberManagementParent {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.mockupHeroIcon {
+  animation-delay: 0.2s;
+}
+
+/* Additional styling for better visual hierarchy */
+.marketingParent,
+.marketingGroup {
+  text-align: left;
+}
+
+.button2 {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 2px solid #E5E7EB;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button2:hover {
+  border-color: #4F46E5;
+}
+
+.iconJamIconsOutlineL {
+  width: 24px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.menu {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 20px 0;
+}
+
+.footer09Child {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 32px 0;
+}
+
+.greelogix202xAllRightsR {
+  text-align: center;
+}
+
+.ianKleinWrapper {
+  margin-top: 8px;
+}
+
+.menThaiOnlyOneParent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,110 @@
+/* Custom Toast Styles - Matching Fello Theme */
+
+/* Toast Container */
+.Toastify__toast-container {
+  font-family: 'Noto Sans Thai Looped', 'Prompt', sans-serif !important;
+}
+
+/* Base Toast Style */
+.Toastify__toast {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+  border-radius: 8px !important;
+  padding: 12px 16px !important;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1) !important;
+  min-height: 56px !important;
+}
+
+/* Toast Text */
+.Toastify__toast-body {
+  font-size: 14px !important;
+  padding: 0 !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.2px !important;
+}
+
+/* Success Toast - Green Theme */
+.Toastify__toast--success {
+  background-color: #8ac441 !important;
+  color: white !important;
+}
+
+.Toastify__toast--success .Toastify__toast-icon {
+  color: white !important;
+}
+
+.Toastify__toast--success .Toastify__progress-bar {
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.7),
+    rgba(255, 255, 255, 0.9)
+  ) !important;
+}
+
+/* Error Toast - Soft Red */
+.Toastify__toast--error {
+  background-color: #ef4444 !important;
+  color: white !important;
+}
+
+.Toastify__toast--error .Toastify__toast-icon {
+  color: white !important;
+}
+
+.Toastify__toast--error .Toastify__progress-bar {
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.7),
+    rgba(255, 255, 255, 0.9)
+  ) !important;
+}
+
+/* Close Button */
+.Toastify__close-button {
+  color: white !important;
+  opacity: 0.8 !important;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1 !important;
+}
+
+/* Progress Bar */
+.Toastify__progress-bar {
+  height: 3px !important;
+}
+
+/* Icons */
+.Toastify__toast-icon {
+  width: 18px !important;
+  margin-right: 8px !important;
+}
+
+/* Animation */
+@keyframes toastSlideIn {
+  from {
+    transform: translate3d(0, -110%, 0);
+    opacity: 0;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+.Toastify__toast--top-center {
+  animation: toastSlideIn 0.3s ease-out;
+}
+
+/* Responsive */
+@media only screen and (max-width: 480px) {
+  .Toastify__toast {
+    font-size: 13px !important;
+    padding: 10px 14px !important;
+    min-height: 48px !important;
+  }
+
+  .Toastify__toast-body {
+    font-size: 13px !important;
+  }
+}
